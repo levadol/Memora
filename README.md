@@ -1,7 +1,7 @@
 # Memora
 
 Cognitive training web app with five memory games and three mental arithmetic games. Sessions take 1–3 minutes per game. Track progress over time, earn streak rewards, and complete separate daily training queues for memory and arithmetic.
-
+https://memora-0gw9.onrender.com
 ## Setup
 
 ```bash
