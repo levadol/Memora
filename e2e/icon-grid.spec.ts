@@ -64,6 +64,7 @@ test("screenshot all PA icons in a grid", async ({ page }) => {
   const outPath = path.resolve(
     __dirname,
     "..",
+    "test-results",
     "icon-grid.png"
   );
   await page.screenshot({ path: outPath, fullPage: true });
